@@ -1,4 +1,4 @@
-## Extensions to Core Features on the Map
+## Extensions to Core Features
 
 ### `DraftTable` functionality
 - [ ] Ability to split one column into multiple columns within the same table (_additive_ & _destructive_ action) 
