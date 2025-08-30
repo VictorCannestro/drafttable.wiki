@@ -1,4 +1,4 @@
-## Features on the Map
+## Extension Features on the Map
 
 ### `DraftTable` functionality
 - [x] Derive 1 new column from 1 column (_additive_) 
