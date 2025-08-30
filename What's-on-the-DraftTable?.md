@@ -27,4 +27,4 @@
 ## Features on the Table
 - [ ] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
 - [ ] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
-- [ ] Integration with Tribuo for ML support
+- [ ] Possible integration with [Tribuo](https://github.com/oracle/tribuo) for ML support
