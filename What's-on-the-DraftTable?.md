@@ -24,6 +24,13 @@
 - [ ] `DraftTable` "Group By" support (`TableGrouping`)
 
 
+## CI Pipeline, Packaging, and Distribution
+- [ ] Standardize the `build.gradle` with best practices 
+- [ ] Establish versioning strategy
+- [ ] Establish package publish 
+- [ ] Set up GitHub Actions CI Pipeline
+
+
 ## Features on the Table
 - [ ] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
 - [ ] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
