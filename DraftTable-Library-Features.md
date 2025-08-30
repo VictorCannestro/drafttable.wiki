@@ -1,11 +1,6 @@
-## Extension Features on the Map
+## Extensions to Core Features on the Map
 
 ### `DraftTable` functionality
-- [x] Derive 1 new column from 1 column (_additive_) 
-- [x] Derive 1 new column from 2 columns (_additive_) 
-- [x] Melt 2 columns into 1 new column (_destructive_) 
-- [x] Gather all columns into 1 column (_destructive_) 
-- [x] Gather strict subset of columns into 1 column (_destructive_) 
 - [ ] Ability to split one column into multiple columns within the same table (_additive_ & _destructive_ action) 
 
 ### `Column` functionality
