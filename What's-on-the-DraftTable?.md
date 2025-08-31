@@ -11,6 +11,7 @@
 - [x] Pretty Printing
      - [x] Basic functionality
      - [x] Add max limit to `prettyPrint()` displayed strings in a given column
+     - [ ] Address special characters defect - produces misaligned output 
 - [x] Export to JSON
 - [x] Export to CSV
 - [x] Descriptive statistics via the [Apache Commons Mathematics Library](https://commons.apache.org/proper/commons-math/)
