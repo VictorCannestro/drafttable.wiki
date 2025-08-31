@@ -5,7 +5,7 @@
 
 ### `Column` functionality
 - [x] Add `firstValue()` and `lastValue()` convenience methods for columns
-- [ ] Ability to split one column into a table of multiple columns (_additive_ & _destructive_ action) 
+- [x] Ability to split one column into a table of multiple columns (_additive_ & _destructive_ action) 
 
 ### Output
 - [x] Pretty Printing
