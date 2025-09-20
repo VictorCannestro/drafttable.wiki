@@ -2,17 +2,22 @@
 
 ### `DraftTable` functionality
 - [ ] Ability to split one column into multiple columns within the same table (_additive_ & _destructive_ action) 
+- [x] Add ability to name and rename the table
+     - [x] Automatically assign table name the CSV filename (minus extension) when creating from CSV
 
 ### `Column` functionality
 - [x] Add `firstValue()` and `lastValue()` convenience methods for columns
 - [x] Ability to split one column into a table of multiple columns (_additive_ & _destructive_ action) 
+
+### Input
+- [x] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
 
 ### Output
 - [x] Pretty Printing
      - [x] Basic functionality
      - [x] Add max limit to `prettyPrint()` displayed strings in a given column
      - [ ] Address special characters defect - produces misaligned output 
-- [x] Export to JSON
+- [x] Export to JSON & JSON String
 - [x] Export to CSV
 - [x] Descriptive statistics via the [Apache Commons Mathematics Library](https://commons.apache.org/proper/commons-math/)
 - [x] Table Structure summary
@@ -23,6 +28,7 @@
 #### "Group By" support
 - [x] Column "Group By" support (`ColumnGrouping`)
 - [ ] `DraftTable` "Group By" support (`TableGrouping`)
+- [ ] Associate column name with column aggregation table and printout
 
 
 ## CI Pipeline, Packaging, and Distribution
@@ -33,6 +39,5 @@
 
 
 ## Features on the Table
-- [ ] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
 - [ ] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
-- [ ] Possible integration with [Tribuo](https://github.com/oracle/tribuo) for ML support
+- [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
