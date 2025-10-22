@@ -34,12 +34,14 @@
 ## CI Pipeline, Packaging, and Distribution
 - [ ] Standardize the `build.gradle` with best practices 
 - [ ] Establish versioning strategy
-- [ ] Establish package publish 
 - [ ] Set up GitHub Actions CI Pipeline
+- [ ] Establish package publish to Maven Central
+- [ ] Set up code coverage reporting
+
 
 
 ## Features on the Table
 - [ ] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
 - [ ] Migrate from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
-- [ ] Introduce the [PITest](https://pitest.org/) mutation testing to improve library testing
+- [ ] Improve library testing by introducing the [PITest](https://pitest.org/) mutation testing tool
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
