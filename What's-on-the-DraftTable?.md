@@ -40,4 +40,6 @@
 
 ## Features on the Table
 - [ ] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
+- [ ] Migrate from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
+- [ ] Introduce the [PITest](https://pitest.org/) mutation testing to improve library testing
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
