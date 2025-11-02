@@ -11,6 +11,7 @@
 
 ### Input
 - [x] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
+- [x] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
 
 ### Output
 - [x] Pretty Printing
@@ -41,7 +42,6 @@
 
 
 ## Features on the Table
-- [ ] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
 - [ ] Migrate from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
 - [ ] Improve library testing by introducing the [PITest](https://pitest.org/) mutation testing tool
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
