@@ -4,10 +4,12 @@
 - [ ] Ability to split one column into multiple columns within the same table (_additive_ & _destructive_ action) 
 - [x] Add ability to name and rename the table
      - [x] Automatically assign table name the CSV filename (minus extension) when creating from CSV
+- [ ] Rolling or windowed operations over 1+ rows
 
 ### `Column` functionality
 - [x] Add `firstValue()` and `lastValue()` convenience methods for columns
 - [x] Ability to split one column into a table of multiple columns (_additive_ & _destructive_ action) 
+- [ ] Rolling or windowed operations over 1+ values
 
 ### Input
 - [x] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
