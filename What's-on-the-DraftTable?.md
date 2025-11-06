@@ -15,6 +15,7 @@
 - [x] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
 - [x] Read from TSV and TXT file CSV derivations
 - [x] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
+- [ ] Create table from Excel formats
 - [ ] Create table from [Apache Parquet](https://parquet.apache.org/) file
 
 ### Output
@@ -22,10 +23,12 @@
      - [x] Basic functionality
      - [x] Add max limit to `prettyPrint()` displayed strings in a given column
      - [ ] Address special characters defect - produces misaligned output 
-- [x] Export to JSON & JSON String
-- [x] Export to CSV
 - [x] Descriptive statistics via the [Apache Commons Mathematics Library](https://commons.apache.org/proper/commons-math/)
 - [x] Table Structure summary
+- [x] Export to JSON & JSON String
+- [x] Export to CSV and related delimited formats with customizable options
+- [ ] Export to Excel formats
+
 
 ### Aggregation
 - [ ] [Frequency Tables](https://libguides.library.kent.edu/SPSS/FrequenciesCategorical)
