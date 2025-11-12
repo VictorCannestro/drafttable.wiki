@@ -36,7 +36,7 @@
 #### "Group By" support
 - [x] Column "Group By" support (`ColumnGrouping`)
 - [ ] `DraftTable` "Group By" support (`TableGrouping`)
-- [ ] Associate column name with column aggregation table and printout
+- [x] Associate column name with column aggregation table and printout
 
 
 ## CI Pipeline, Packaging, and Distribution
