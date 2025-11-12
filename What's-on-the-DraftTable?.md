@@ -1,7 +1,7 @@
 ## Extensions to Core Features
 
 ### `DraftTable` functionality
-- [ ] Ability to split one column into multiple columns within the same table (_additive_ & _destructive_ action) 
+- [x] Ability to split one column into multiple columns within the same table (_additive_ & _destructive_ action) 
 - [x] Add ability to name and rename the table
      - [x] Automatically assign table name the CSV filename (minus extension) when creating from CSV
 - [ ] Rolling or windowed operations over 1+ rows
