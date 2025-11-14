@@ -1,4 +1,4 @@
-## Extensions to Core Features
+## 1. Extensions to Core Features
 
 ### `DraftTable` functionality
 - [x] Ability to split one column into multiple columns within the same table (_additive_ & _destructive_ action) 
@@ -38,7 +38,7 @@
 - [x] Associate column name with column aggregation table and printout
 
 
-## CI Pipeline, Packaging, and Distribution
+## 2. CI Pipeline, Packaging, and Distribution
 - [ ] Standardize the `build.gradle` with best practices 
 - [ ] Establish versioning strategy
 - [ ] Set up GitHub Actions CI Pipeline
@@ -47,7 +47,7 @@
 
 
 
-## Features on the Table
+## 3. Features on the Table
 - [ ] Improve library testing by introducing the [PITest](https://pitest.org/) mutation testing tool
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
 - [ ] Migrate from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
