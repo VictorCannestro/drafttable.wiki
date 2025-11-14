@@ -15,7 +15,7 @@
 - [x] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
 - [x] Read from TSV and TXT file CSV derivations
 - [x] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)'
-- [ ] Create table from JSON array file
+- [x] Create table from JSON array file (local or via URL)
 - [ ] Create table from Excel formats
 - [ ] Create table from [Apache Parquet](https://parquet.apache.org/) file
 
@@ -50,6 +50,6 @@
 
 
 ## Features on the Table
-- [ ] Migrate from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
 - [ ] Improve library testing by introducing the [PITest](https://pitest.org/) mutation testing tool
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
+- [ ] Migrate from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
