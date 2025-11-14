@@ -28,8 +28,6 @@
 - [x] Table Structure summary
 - [x] Export to JSON & JSON String
 - [x] Export to CSV and related delimited formats with customizable options
-- [ ] Export to Excel formats
-
 
 ### Aggregation
 - [ ] [Frequency Tables](https://libguides.library.kent.edu/SPSS/FrequenciesCategorical)
