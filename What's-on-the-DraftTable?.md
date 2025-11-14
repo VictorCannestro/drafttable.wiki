@@ -14,7 +14,8 @@
 ### Input
 - [x] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
 - [x] Read from TSV and TXT file CSV derivations
-- [x] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)
+- [x] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)'
+- [ ] Create table from JSON array file
 - [ ] Create table from Excel formats
 - [ ] Create table from [Apache Parquet](https://parquet.apache.org/) file
 
