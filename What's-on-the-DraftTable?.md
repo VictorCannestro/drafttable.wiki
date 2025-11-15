@@ -1,5 +1,8 @@
 ## 1. Extensions to Core Features
 
+### Annotations 
+- [ ] Add `@Mappable` annotation to auto-generate an `asMap()` implementation in the style of Lombok
+
 ### `DraftTable` functionality
 - [x] Ability to split one column into multiple columns within the same table (_additive_ & _destructive_ action) 
 - [x] Add ability to name and rename the table
