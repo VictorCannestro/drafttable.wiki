@@ -43,7 +43,7 @@
 - [ ] Standardize the `build.gradle` with best practices 
 - [ ] Establish versioning strategy
 - [ ] Set up GitHub Actions CI Pipeline
-- [ ] Establish package publish to Maven Central
+- [ ] Establish package publish to Maven Central or [Apache Maven](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry)
 - [ ] Set up code coverage reporting
 
 
