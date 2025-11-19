@@ -16,9 +16,11 @@
 
 ### Input
 - [x] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
-- [x] Read from TSV and TXT file CSV derivations
-- [x] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)'
+     - [x] Read from TSV and TXT file CSV derivations
+     - [x] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)'
 - [x] Create table from JSON array file via local or URI (e.g., GitHub raw JSON link)
+- [ ] Native [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946) support
+     - [ ] Built-in GeoJSON feature classes  
 - [ ] Create table from Excel formats
 - [ ] Create table from [Apache Parquet](https://parquet.apache.org/) file
 
@@ -26,7 +28,6 @@
 - [x] Pretty Printing
      - [x] Basic functionality
      - [x] Add max limit to `prettyPrint()` displayed strings in a given column
-     - [ ] Address special characters defect - produces misaligned output 
 - [x] Descriptive statistics via the [Apache Commons Mathematics Library](https://commons.apache.org/proper/commons-math/)
 - [x] Table Structure summary
 - [x] Export to JSON & JSON String
