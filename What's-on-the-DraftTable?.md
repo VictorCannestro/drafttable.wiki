@@ -30,8 +30,9 @@
 - [x] Descriptive statistics via the [Apache Commons Mathematics Library](https://commons.apache.org/proper/commons-math/)
 - [x] Table Structure summary
 - [x] Export to JSON & JSON String
-     - [ ] Ability to export chunks to one or more files
+     - [x] Ability to export chunks to one or more files
 - [x] Export to CSV and related delimited formats with customizable options
+     - [ ] Ability to export chunks to one or more files
 
 ### Aggregation
 - [ ] [Frequency Tables](https://libguides.library.kent.edu/SPSS/FrequenciesCategorical)
