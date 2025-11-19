@@ -38,21 +38,20 @@
 - [ ] [Frequency Tables](https://libguides.library.kent.edu/SPSS/FrequenciesCategorical)
 - [ ] [Cross Tabs output](https://libguides.library.kent.edu/SPSS/Crosstabs)
 #### "Group By" support
+- [x] Associate column name with column aggregation table and printout
 - [x] Column "Group By" support (`ColumnGrouping`)
 - [ ] `DraftTable` "Group By" support (`TableGrouping`)
-- [x] Associate column name with column aggregation table and printout
 
 
 ## 2. CI Pipeline, Packaging, and Distribution
+- [x] Establish versioning strategy ([SemVer](https://semver.org/))
 - [ ] Standardize the `build.gradle` with best practices 
-- [ ] Establish versioning strategy
 - [ ] Set up GitHub Actions CI Pipeline
 - [ ] Establish package publish to Maven Central or [Apache Maven](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry)
 - [ ] Set up code coverage reporting
 
 
-
 ## 3. Features on the Table
 - [ ] Improve library testing by introducing the [PITest](https://pitest.org/) mutation testing tool
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
-- [ ] Migrate from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
+- [ ] Consider migrating from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
