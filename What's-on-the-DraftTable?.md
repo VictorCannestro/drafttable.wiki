@@ -32,7 +32,7 @@
 - [x] Export to JSON & JSON String
      - [x] Ability to export chunks to one or more files
 - [x] Export to CSV and related delimited formats with customizable options
-     - [ ] Ability to export chunks to one or more files
+     - [x] Ability to export chunks to one or more files
 
 ### Aggregation
 - [ ] [Frequency Tables](https://libguides.library.kent.edu/SPSS/FrequenciesCategorical)
@@ -54,4 +54,5 @@
 ## 3. Features on the Table
 - [ ] Improve library testing by introducing the [PITest](https://pitest.org/) mutation testing tool
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
+- [ ] Tutorial using GeoJson data for Geospatial Analysis
 - [ ] Consider migrating from [OpenCSV](https://opencsv.sourceforge.net/) to [FastCSV](https://fastcsv.org/)
