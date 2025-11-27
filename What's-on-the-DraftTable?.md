@@ -18,7 +18,9 @@
 - [x] Improved CSV support (more delimiter formats, give more power to users to customize and define their own readers/writers etc.)
      - [x] Read from TSV and TXT file CSV derivations
      - [x] Create table from remote CSV data via URI (e.g., GitHub raw CSV link)'
-- [x] Create table from JSON array file via local or URI (e.g., GitHub raw JSON link)
+- [x] Create table from a JSON or JSON array file via local or URI (e.g., GitHub raw JSON link)
+- [x] Create table from an HTTP response (add capability to send HTTP GET request)
+     - [x] URI builder support 
 - [ ] Native [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946) support
      - [ ] Built-in GeoJSON feature classes  
 - [ ] Create table from Excel formats
