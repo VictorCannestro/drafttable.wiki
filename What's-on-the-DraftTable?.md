@@ -21,6 +21,7 @@
 - [x] Create table from a JSON or JSON array file via local or URI (e.g., GitHub raw JSON link)
 - [x] Create table from an HTTP response (add capability to send HTTP GET request)
      - [x] URI builder support 
+     - [ ] Improve HTTP response wrapper with retry and error handling 
 - [ ] Native [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946) support
      - [ ] Built-in GeoJSON feature classes  
 - [ ] Create table from Excel formats
