@@ -56,6 +56,7 @@
 
 
 ## 3. Features on the Table
+- [ ] Incorporate the [failsafe](https://github.com/failsafe-lib/failsafe) library for HTTP retry features
 - [ ] Improve library testing by introducing the [PITest](https://pitest.org/) mutation testing tool
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
 - [ ] Tutorial using GeoJson data for Geospatial Analysis
