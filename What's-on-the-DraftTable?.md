@@ -21,7 +21,7 @@
 - [x] Create table from a JSON or JSON array file via local or URI (e.g., GitHub raw JSON link)
 - [x] Create table from an HTTP response (add capability to send HTTP GET request)
      - [x] URI builder support 
-     - [ ] Improve HTTP response wrapper with retry and error handling 
+     - [x] Incorporate the [failsafe](https://github.com/failsafe-lib/failsafe) library for HTTP retry features 
 - [ ] Native [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946) support
      - [ ] Built-in GeoJSON feature classes  
 - [ ] Create table from Excel formats
@@ -56,7 +56,6 @@
 
 
 ## 3. Features on the Table
-- [ ] Incorporate the [failsafe](https://github.com/failsafe-lib/failsafe) library for HTTP retry features
 - [ ] Improve library testing by introducing the [PITest](https://pitest.org/) mutation testing tool
 - [ ] Tutorial using [Tribuo](https://github.com/oracle/tribuo) for ML support
 - [ ] Tutorial using GeoJson data for Geospatial Analysis
