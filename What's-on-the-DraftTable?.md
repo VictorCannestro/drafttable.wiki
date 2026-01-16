@@ -53,6 +53,7 @@
 - [ ] Set up GitHub Actions CI Pipeline
 - [ ] Establish package publish to Maven Central or [Apache Maven](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry)
 - [ ] Set up code coverage reporting
+- [ ] Generate Javadoc and host with GitHub Pages. Link each high‑level feature (e.g., melt, groupBy) to runnable examples so devs can copy‑paste
 
 
 ## 3. Features on the Table
