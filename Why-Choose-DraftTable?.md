@@ -10,7 +10,10 @@ This design is:
 - Self‑documenting
 - Easy for Java developers to pick up
 
-Competitors (Tablesaw, DFLib) tend to expose broad APIs, whereas DraftTable treats tabular operations as a pipeline with verbs instead of operations scattered across utility classes. This simplicity is a real competitive advantage.
+> [!TIP]
+> Competitors (Tablesaw, DFLib) tend to expose broad APIs, whereas **DraftTable treats tabular operations as a pipeline with verbs** instead of operations scattered across utility classes or nesting queries. This simplicity is a real competitive advantage.
+
+***
 
 ### 2. DraftTable is designed to feel like “SQL + Streams”
 Most competing Java libraries fall into:
@@ -26,13 +29,18 @@ DraftTable is unique in providing:
 
 This combination is genuinely distinct.
 
+***
+
 ### 3. Focus on Readability Over Exhaustiveness
 Tablesaw and DFLib try to be Pandas analogs, but this increases API weight. DraftTable instead uses:
 - Few conceptual primitives
 - Highly chainable operations
 - Small cognitive load 
 
-**Users who want to stay in “flow” while transforming data will prefer DraftTable's style.**
+> [!TIP]
+> **Users who want to stay in “flow” while transforming data will prefer DraftTable's style.**
+
+***
 
 ### 4. Consistency & Type Preservation
 DraftTable's design embraces Java’s strengths:
@@ -45,6 +53,8 @@ Whereas Pandas‑inspired libraries rely on:
 - Pre-defined column-types that place restrictions on data types
 
 DraftTable provides the most type flexible solution for pipelines.
+
+***
 
 ### 5. Minimal Dependencies & Footprint 
 Fahmatrix is also minimal, but DraftTable offers:
@@ -59,16 +69,16 @@ Meanwhile, Tablesaw and DFLib bring heavy extras (plotting, notebook kernels, da
 
 
 ## 7 More Reasons to Choose DraftTable
-✔ 1. It offers the cleanest and most fluent API out of competing Java DataFrame libraries. Tablesaw is powerful but heavy; Fahmatrix is light but limited; DFLib is huge. DraftTable hits the sweet spot.
+✔ It **treats data pipelines as first-class citizens**. This is uncommon in Java, where APIs are often imperative or object‑manipulation driven.
 
-✔ 2. It **treats data pipelines as first-class citizens**. This is uncommon in Java, where APIs are often imperative or object‑manipulation driven.
+✔ It offers the cleanest and most fluent API out of competing Java DataFrame libraries. Tablesaw is powerful but heavy; Fahmatrix is light but limited; DFLib is huge. DraftTable hits the sweet spot.
 
-✔ 3. It is the most Java‑idiomatic implementation. Competitors mimic Pandas; DraftTable embraces Java 17+ features and semantics.
+✔ It is the most Java‑idiomatic implementation. Competitors mimic Pandas; DraftTable embraces Java 17+ features and semantics.
 
-✔ 4. It provides expressive table transformations missing in competitors. DraftTable's inclusion of operations like melt, pipeline introspection, and inline transforms stands out.
+✔ It provides expressive table transformations missing in competitors. DraftTable's inclusion of operations like melt, pipeline introspection, and inline transforms stands out.
 
-✔ 5. It avoids the bloat of the big frameworks. No dashboards, notebooks, machine learning adapters, or visualization dependencies. Users who want a pure table manipulation library gravitate toward DraftTable.
+✔ It avoids the bloat of the big frameworks. No dashboards, notebooks, machine learning adapters, or visualization dependencies. Users who want a pure table manipulation library gravitate toward DraftTable.
 
-✔ 6. It is easier to onboard for Java developers. The learning curve is far lower than DFLib or Tablesaw.
+✔ It is easier to onboard for Java developers. The learning curve is far lower than DFLib or Tablesaw.
 
-✔ 7. It is opinionated in the "right" ways. DraftTable prioritizes readability, composability, declarative transforms, and predictable behavior. This is a differentiator: DraftTable is not trying to be “everything,” so it is better at what it focuses on.
+✔ It is opinionated in the "right" ways. DraftTable prioritizes readability, composability, declarative transforms, and predictable behavior. This is a differentiator: DraftTable is not trying to be “everything,” so it is better at what it focuses on.
