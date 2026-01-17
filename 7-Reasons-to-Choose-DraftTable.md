@@ -1,5 +1,3 @@
-# Why might someone choose DraftTable over competitors? 
-
 ✔ 1. It offers the cleanest and most fluent API out of competing Java DataFrame libraries. Tablesaw is powerful but heavy; Fahmatrix is light but limited; DFLib is huge. DraftTable hits the sweet spot.
 
 ✔ 2. It **treats data pipelines as first-class citizens**. This is uncommon in Java, where APIs are often imperative or object‑manipulation driven.
