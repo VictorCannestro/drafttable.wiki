@@ -23,7 +23,8 @@ DraftTable favors:
 - **Declarative feel** → DSL-like operations (where, transform, melt)
 - **Uniform API surface** 
 
-## DFLib — Ambitious, Feature‑Dense, and Multifunctional
+
+## 2. DFLib — Ambitious, Feature‑Dense, and Multifunctional
 DFLib positions itself as an entire data engineering + analysis platform: DataFrames, ETL tools, Jupyter kernel, charting, dashboarding, and multi-format import/export (CSV, Excel, JSON, Avro, Parquet).
 
 ### DFLib Implementation Style
@@ -40,7 +41,7 @@ DraftTable is:
 - **Lightweight and code‑centric** 
 - **Does not attempt to replace a BI pipeline, notebook environment, or dashboard builder**
 
-## Fahmatrix — Lightweight, Pandas‑Inspired, Minimalist
+## 3. Fahmatrix — Lightweight, Pandas‑Inspired, Minimalist
 Fahmatrix is a smaller, dependency‑free Java 17+ data library intended to mimic Pandas but with simplicity and performance. It offers Series/DataFrame, CSV import, slicing, statistics, and parallel numeric ops.
 
 ### Fahmatrix Implementation Style
