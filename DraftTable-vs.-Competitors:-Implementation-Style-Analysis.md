@@ -16,7 +16,7 @@ DraftTable favors:
 - Minimalism → fewer conceptual primitives
 - Fluent pipelines → chainable transformations reminiscent of Stream API
 - Declarative feel → DSL-like operations (where, transform, melt)
-- Uniform API surface### Compared to DraftTable
+- Uniform API surface 
 DraftTable favors: rather than many column subclasses 
 DraftTable’s style is much cleaner and more pipeline‑oriented , whereas Tablesaw’s style is more “toolbox - heavy” and sometimes cumbersome for newcomers.
 
