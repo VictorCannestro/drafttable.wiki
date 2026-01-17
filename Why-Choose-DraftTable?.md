@@ -31,18 +31,20 @@ Tablesaw and DFLib try to be Pandas analogs, but this increases API weight. Draf
 - Few conceptual primitives
 - Highly chainable operations
 - Small cognitive load 
+
 **Users who want to stay in “flow” while transforming data will prefer DraftTable's style.**
 
-### 4. Consistency & Type Safety
+### 4. Consistency & Type Preservation
 DraftTable's design embraces Java’s strengths:
-- Records
+- Strong typing
+- Classes & Records
 - Generics
 - Streams & Lambdas, etc.
 
 Whereas Pandas‑inspired libraries rely on:
-- Dynamic typing ()
-- Pre-defined column-types place restrictions on data
-- API methods that assume Python‑style duck typing, DraftTable provides a type‑correct pipeline.
+- Pre-defined column-types that place restrictions on data types
+
+DraftTable provides the most type flexible solution for pipelines.
 
 ### 5. Minimal Dependencies & Footprint 
 Fahmatrix is also minimal, but DraftTable offers:
